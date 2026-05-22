@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>陈懂佳｜Liquid Glass Personal Profile</title>
+    <meta
+      name="description"
+      content="陈懂佳的液态玻璃粉幻彩相亲个人主页，展示人物档案、生活照片、性格、事业与择偶标准。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Barlow:wght@300;400;500;600&family=Alex+Brush&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="video-bg" aria-hidden="true">
+      <video src="./assets/bg-liquid.mp4" autoplay muted loop playsinline preload="auto"></video>
+    </div>
+    <div class="liquid-bg" aria-hidden="true">
+      <span class="bokeh bokeh-one"></span>
+      <span class="bokeh bokeh-two"></span>
+      <span class="bokeh bokeh-three"></span>
+      <span class="crystal crystal-one"></span>
+      <span class="crystal crystal-two"></span>
+    </div>
+    <div class="page-grain" aria-hidden="true"></div>
+
+    <header class="topbar liquid-glass">
+      <div class="brand">
+        <span class="brand-mark">CDJ</span>
+        <div>
+          <div class="brand-name">陈懂佳</div>
+          <div class="brand-sub">清醒 · 温柔 · 轻奢文创科技</div>
+        </div>
+      </div>
+
+      <nav class="nav-chips" aria-label="页面导航">
+        <a href="#gallery" class="liquid-glass chip">照片</a>
+        <a href="#profile" class="liquid-glass chip">档案</a>
+        <a href="#standards" class="liquid-glass chip">择偶标准</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow liquid-glass">18岁 / 已成年 / 一线城市定居</div>
+          <h1 class="hero-title" data-words>
+            <span class="hero-title-cn">陈懂佳</span>
+            <span class="hero-title-en">CHEN DONGJIA</span>
+          </h1>
+          <p class="hero-lead">
+            轻奢文创科技公司创始人兼总裁。清醒独立，也保留温柔、慢热和稳定的生活节奏。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#gallery" class="liquid-glass-strong pill-btn primary">
+              <span>查看照片</span>
+              <span class="btn-arrow">→</span>
+            </a>
+            <a href="#standards" class="liquid-glass pill-btn secondary">
+              <span>了解标准</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item liquid-glass">
+              <span class="meta-label">身份</span>
+              <span class="meta-value">创始人&总裁</span>
+            </div>
+            <div class="meta-item liquid-glass">
+              <span class="meta-label">状态</span>
+              <span class="meta-value">母胎单身</span>
+            </div>
+            <div class="meta-item liquid-glass">
+              <span class="meta-label">作息</span>
+              <span class="meta-value">规律自律</span>
+            </div>
+            <div class="meta-item liquid-glass">
+              <span class="meta-label">气质</span>
+              <span class="meta-value">清冷贵气</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-feature liquid-glass-strong">
+          <img src="./assets/04-gym.jpg" alt="健身生活照" />
+          <figcaption>
+            <span>FOCUS</span>
+            <strong>自律感</strong>
+            <em>规律运动，保持清醒稳定的生活状态。</em>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">THREE-FRAME LIFE</p>
+            <h2 class="section-title">生活三面</h2>
+          </div>
+          <p class="section-copy">
+            自律、松弛、安静，三种日常状态组成更完整的第一印象。
+          </p>
+        </div>
+
+        <div class="portrait-stage liquid-glass-strong reveal-on-scroll" data-gallery>
+          <div class="portrait-main">
+            <img src="./assets/04-gym.jpg" alt="主视觉照片" data-main-image />
+            <div class="portrait-shine" aria-hidden="true"></div>
+            <div class="portrait-caption">
+              <span data-main-index>01</span>
+              <strong data-main-title>自律感</strong>
+              <em data-main-copy>保持身材管理和规律作息，生活节奏清醒稳定。</em>
+            </div>
+          </div>
+
+          <div class="portrait-strip" role="list" aria-label="照片切换">
+            <button
+              class="portrait-card is-active"
+              type="button"
+              data-src="./assets/04-gym.jpg"
+              data-index="01"
+              data-title="自律感"
+              data-copy="保持身材管理和规律作息，生活节奏清醒稳定。"
+            >
+              <span class="portrait-thumb">
+                <img src="./assets/04-gym.jpg" alt="健身生活照缩略图" />
+              </span>
+              <span class="portrait-text">
+                <small>01 / DISCIPLINE</small>
+                <strong>自律感</strong>
+                <em>规律运动，干净清爽。</em>
+              </span>
+            </button>
+
+            <button
+              class="portrait-card motion-card"
+              type="button"
+              data-src="./assets/05-camping.jpg"
+              data-index="02"
+              data-title="松弛感"
+              data-copy="喜欢短途旅行和自然环境，比起热闹更偏爱舒服自在。"
+            >
+              <span class="portrait-thumb">
+                <img src="./assets/05-camping.jpg" alt="户外生活照缩略图" />
+              </span>
+              <span class="portrait-text">
+                <small>02 / OUTDOOR</small>
+                <strong>松弛感</strong>
+                <em>自然、慢热、舒服相处。</em>
+              </span>
+            </button>
+
+            <button
+              class="portrait-card motion-card"
+              type="button"
+              data-src="./assets/06-reading.jpg"
+              data-index="03"
+              data-title="安静感"
+              data-copy="阅读、独处、居家放松，是她恢复能量的方式。"
+            >
+              <span class="portrait-thumb">
+                <img src="./assets/06-reading.jpg" alt="阅读生活照缩略图" />
+              </span>
+              <span class="portrait-text">
+                <small>03 / READING</small>
+                <strong>安静感</strong>
+                <em>温柔慢热，内心稳定。</em>
+              </span>
+            </button>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="story-section">
+        <div class="story-grid">
+          <article class="story-card liquid-glass reveal-on-scroll">
+            <span class="story-number">01</span>
+            <h3>外在清冷，生活有温度</h3>
+            <p>日常穿搭简约干净，不张扬。相处里慢热、细腻，更喜欢真诚直接的表达。</p>
+          </article>
+          <figure class="story-image tall reveal-on-scroll">
+            <img src="./assets/05-camping.jpg" alt="户外松弛生活照" />
+          </figure>
+          <figure class="story-image reveal-on-scroll">
+            <img src="./assets/06-reading.jpg" alt="阅读居家生活照" />
+          </figure>
+          <article class="story-card liquid-glass-strong reveal-on-scroll">
+            <span class="story-number">02</span>
+            <h3>自律上进，也懂得放松</h3>
+            <p>创业、学业、运动和生活秩序并行。希望遇到情绪稳定、愿意认真经营关系的人。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="memory-section">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">ORIGINAL MOMENTS</p>
+            <h2 class="section-title">原始照片记忆</h2>
+          </div>
+          <p class="section-copy">把之前的三张照片重新接回页面，补足生活、约会和氛围感。</p>
+        </div>
+
+        <div class="memory-grid">
+          <figure class="memory-card liquid-glass reveal-on-scroll">
+            <img src="./assets/07-cafe.png" alt="咖啡厅人物照" />
+            <figcaption>
+              <span>CAFE</span>
+              <strong>清冷约会感</strong>
+              <em>素色穿搭，安静坐感，适合做个人气质展示。</em>
+            </figcaption>
+          </figure>
+          <figure class="memory-card liquid-glass-strong reveal-on-scroll">
+            <img src="./assets/08-night.png" alt="夜景摩天轮人物照" />
+            <figcaption>
+              <span>NIGHT</span>
+              <strong>轻奢氛围感</strong>
+              <em>夜色、灯光与白裙，补充浪漫但克制的视觉层次。</em>
+            </figcaption>
+          </figure>
+          <figure class="memory-card liquid-glass reveal-on-scroll">
+            <img src="./assets/09-dinner.png" alt="晚餐鲜花生活照" />
+            <figcaption>
+              <span>DINNER</span>
+              <strong>生活仪式感</strong>
+              <em>花束、晚餐与蛋糕，呈现真实生活里的柔软面。</em>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="profile-section reveal-on-scroll" id="profile">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">PROFILE</p>
+            <h2 class="section-title">人物档案</h2>
+          </div>
+          <p class="section-copy">关键词：清冷、独立、真诚、低调。</p>
+        </div>
+
+        <div class="profile-grid">
+          <article class="profile-card liquid-glass">
+            <h3>基础信息</h3>
+            <dl>
+              <div><dt>姓名</dt><dd>陈懂佳</dd></div>
+              <div><dt>年龄</dt><dd>18岁</dd></div>
+              <div><dt>身高 / 体重</dt><dd>168cm / 48kg</dd></div>
+              <div><dt>学历</dt><dd>统招本科在读</dd></div>
+              <div><dt>身份</dt><dd>创始人 & 总裁</dd></div>
+              <div><dt>状态</dt><dd>母胎单身，无感情史</dd></div>
+            </dl>
+          </article>
+
+          <article class="profile-card liquid-glass">
+            <h3>性格与事业</h3>
+            <p>外冷内热，理智清醒，慢热但细腻。</p>
+            <p>17岁创业，现经营稳定盈利的文创科技公司，兼顾学业与事业。</p>
+          </article>
+        </div>
+
+        <div class="quick-tags">
+          <span class="liquid-glass tag">清淡穿搭</span>
+          <span class="liquid-glass tag">规律作息</span>
+          <span class="liquid-glass tag">真诚直白</span>
+          <span class="liquid-glass tag">同城优先</span>
+        </div>
+
+        <div class="interest-grid">
+          <article class="interest-card liquid-glass">
+            <h3>兴趣爱好</h3>
+            <ul>
+              <li>阅读、书法、品茶、收藏小众艺术品</li>
+              <li>短途自驾、马术、轻健身、海边散步</li>
+            </ul>
+          </article>
+
+          <article class="interest-card liquid-glass">
+            <h3>家庭背景</h3>
+            <ul>
+              <li>普通经商家庭，父母开明通透</li>
+              <li>家庭氛围和睦，尊重婚恋自由</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="lifestyle-section">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">LIFESTYLE</p>
+            <h2 class="section-title">她的日常偏好</h2>
+          </div>
+          <p class="section-copy">用画面替代堆叠文字，让信息更轻。</p>
+        </div>
+
+        <div class="lifestyle-grid">
+          <figure class="life-tile liquid-glass reveal-on-scroll">
+            <img src="./assets/04-gym.jpg" alt="运动自律" />
+            <figcaption><span>运动</span><strong>规律轻健身</strong></figcaption>
+          </figure>
+          <figure class="life-tile liquid-glass reveal-on-scroll">
+            <img src="./assets/05-camping.jpg" alt="短途旅行" />
+            <figcaption><span>旅行</span><strong>山野短途行</strong></figcaption>
+          </figure>
+          <figure class="life-tile liquid-glass reveal-on-scroll">
+            <img src="./assets/06-reading.jpg" alt="阅读独处" />
+            <figcaption><span>独处</span><strong>阅读与安静</strong></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="standards-section reveal-on-scroll" id="standards">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">MATCHING STANDARD</p>
+            <h2 class="section-title">择偶标准</h2>
+          </div>
+          <p class="section-copy">直白表达，不拐弯，重点看人品和稳定感。</p>
+        </div>
+
+        <div class="standards-grid">
+          <article class="standard-card liquid-glass-strong">
+            <h3>硬性要求</h3>
+            <ul>
+              <li>20-28岁，心智成熟，情绪稳定</li>
+              <li>干净清爽，无不良嗜好</li>
+              <li>大专及以上，三观端正，谈吐得体</li>
+              <li>同城优先，不接受异地恋</li>
+            </ul>
+          </article>
+
+          <article class="standard-card liquid-glass">
+            <h3>软性要求</h3>
+            <ul>
+              <li>温柔专一，成熟稳重，有责任心</li>
+              <li>积极上进，尊重女性</li>
+              <li>真诚坦率，不撒谎，不套路</li>
+              <li>愿意双向奔赴</li>
+            </ul>
+          </article>
+
+          <article class="standard-card liquid-glass">
+            <h3>避雷黑名单</h3>
+            <ul>
+              <li>油腻套路、妈宝、自私双标</li>
+              <li>情绪暴躁、过度画饼、冷暴力</li>
+              <li>无婚史、无外债、无不良嗜好</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="closing-section reveal-on-scroll">
+        <div class="closing-panel liquid-glass-strong">
+          <p class="closing-kicker">LOOKING FOR</p>
+          <h2 class="closing-title">认真、稳定、真诚</h2>
+          <p class="closing-copy">不需要夸张包装，只要愿意长期相处。</p>
+          <a href="#gallery" class="liquid-glass pill-btn closing-btn">
+            <span>回到照片</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
